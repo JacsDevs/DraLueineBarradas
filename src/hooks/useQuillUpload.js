@@ -3,7 +3,7 @@ import { Quill } from "react-quill";
 import { normalizeInstagramUrl } from "../utils/instagram";
 
 let quillFormatsRegistered = false;
-const DEFAULT_BUTTON_URL = "https://wa.me/5591985807373?text=Ol%C3%A1%20Dra.%20Lueine%2C%20gostaria%20de%20agendar%20uma%20consulta.";
+const DEFAULT_BUTTON_URL = "https://wa.me/5591985807373?text=Ol%C3%A1%20Dra.%20Lueine%2C%20vim%20pelo%20artigo%20e%20gostaria%20de%20agendar%20uma%20consulta.";
 
 function registerQuillFormats() {
   if (quillFormatsRegistered) return;

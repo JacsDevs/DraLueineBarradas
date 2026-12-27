@@ -9,7 +9,7 @@ const SITE_URL = normalizeSiteUrl(
   globalThis.process?.env?.SITE_URL || "https://www.dralueinebarradas.com.br"
 );
 const DEFAULT_TITLE = "Dra. Lueine Barradas | Clínica Geral e Cardiologia Clínica em Bragança, PA";
-const DEFAULT_DESCRIPTION = "Clínica geral e cardiologia clínica em Bragança, Pará. Consultas cardiológicas, check-up e prevenção cardiovascular com a Dra. Lueine Barradas.";
+const DEFAULT_DESCRIPTION = "Consultas médicas em Cardiologia e Obesidade em Bragança, PA";
 const GOOGLE_SITE_VERIFICATION = "-CaSssz5wZlqtZLv4QiJhQZB388YrspiWCKlqx6P6kA";
 const GTM_ID = "GTM-5FV85GKP";
 

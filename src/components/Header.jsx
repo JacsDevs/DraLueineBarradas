@@ -95,7 +95,6 @@ export default function Header() {
         >
           <button onClick={() => handleScrollTo("inicio")}>Início</button>
           <button onClick={() => handleScrollTo("servicos")}>Serviços</button>
-          <button onClick={() => handleScrollTo("consulta")}>Consulta</button>
           <button onClick={() => handleScrollTo("sobre")}>Sobre</button>
           <button onClick={() => handleScrollTo("blog")}>Artigos</button>
           <button onClick={() => handleScrollTo("contato")}>Contato</button>

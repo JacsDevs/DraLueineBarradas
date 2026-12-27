@@ -105,8 +105,7 @@ p {
 }
 
 .hero-text,
-.hero-image,
-.hero-card {
+.hero-image {
   opacity: 0;
   transform: translateY(20px);
   animation: hero-reveal 0.75s ease-out forwards;
@@ -118,10 +117,6 @@ p {
 
 .hero-image {
   animation-delay: 0.25s;
-}
-
-.hero-card {
-  animation-delay: 0.4s;
 }
 
 /* TEXTO */
@@ -154,6 +149,12 @@ p {
   margin-bottom: 0;
 }
 
+.hero-text .hero-specialty {
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+}
+
 /* AÇÕES */
 .hero-actions {
   display: flex;
@@ -182,17 +183,6 @@ p {
   background: #25d366;
 }
 
-.hero-location {
-  border: 1px solid rgba(255,255,255,.25);
-  padding: 6px 12px;
-  border-radius: 6px;
-  font-size: 14px;
-  opacity: .85;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
 /* IMAGEM */
 .hero-image {
   position: relative;
@@ -204,43 +194,6 @@ p {
   width: auto;
   max-height: 90vh;
   height: 770px;
-}
-
-/* CARD */
-.hero-card {
-  position: absolute;
-  bottom: 30px;
-  right: 30px;
-  background: rgba(0,0,0,.3);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  padding: 20px;
-  border-radius: 16px;
-  width: 375px;
-  box-shadow: 0 20px 30px rgba(0,0,0,.4);
-  border: 1px solid rgba(255, 255, 255, 0.3);
-}
-
-.hero-card strong {
-  display: block;
-  margin-bottom: 6px;
-}
-
-.hero-card p {
-  font-size: 14px;
-  opacity: .8;
-  margin-bottom: 10px;
-  color: #fff;
-}
-
-.hero-card ul {
-  list-style: none;
-  padding: 0;
-}
-
-.hero-card li {
-  font-size: 13px;
-  margin-bottom: 6px;
 }
 
 /* SCROLL */
@@ -272,8 +225,7 @@ p {
 
 @media (prefers-reduced-motion: reduce) {
   .hero-text,
-  .hero-image,
-  .hero-card {
+  .hero-image {
     opacity: 1;
     transform: none;
     animation: none;
@@ -305,25 +257,6 @@ p {
     align-items: center;
     flex-wrap: wrap;
   }
-
-  .hero-card {
-    right: 20px;
-    bottom: 20px;
-    padding: 10px;
-    width: 235px;
-  }
-
-  .hero-card strong {
-    font-size: 12px;
-  }
-
-  .hero-card p {
-    font-size: 10px;
-  }
-
-  .hero-card li {
-    font-size: 10px;
-  }
 }
 
 .btn{
@@ -347,30 +280,6 @@ p {
   box-shadow: 0 10px 25px rgba(0,0,0,.08);
 }
 
-.header-card {
-  margin-bottom: 18px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.card-button {
-  background-color: var(--secondary);
-  margin-top: auto;
-  color: white;
-  padding: 10px 15px;
-  border-radius: 999px;
-  text-decoration: none;
-  font-weight: 600;
-  display: inline-flex;
-  gap: 10px;
-  transition: .3s;
-}
-
-.card-button:hover {
-  background: #25d366;
-}
-
 .card-icon-h3 {
   display: flex;
   gap: 10px;
@@ -386,6 +295,17 @@ p {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap:30px;
   margin-top:40px;
+}
+
+.services-list {
+  list-style: none;
+  gap: 20px;
+}
+
+.service-card {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
 }
 
 .card-icon-container {
@@ -597,100 +517,6 @@ button:focus-visible {
 }
 
 
-.procedure-step {
-  max-width: 1100px;
-  margin: auto;
-  display: flex;
-  flex-direction: row;
-  gap: 60px;
-  align-items: center;
-  margin-bottom: 30px;
-}
-
-/* IMAGEM */
-.procedure-image {
-  height: 340px;
-  width: 50%;
-  position: relative;
-  border-radius: 24px;
-  overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0,0,0,.12);
-}
-
-.procedure-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
-}
-
-/* TÍTULO */
-.procedure-title {
-  margin-bottom: 40px;
-}
-
-/* TEXTO */
-.procedure-description {
-  color: #444;
-  max-width: 520px;
-}
-
-/* LISTA */
-.procedure-list {
-  list-style: none;
-  padding: 0;
-}
-
-.procedure-list li {
-  font-size: 14px;
-  color: #444;
-  margin-bottom: 14px;
-  padding-left: 30px;
-  position: relative;
-}
-
-.procedure-list li::before {
-  content: "✓";
-  position: absolute;
-  left: 0;
-  color: var(--secondary);
-  font-weight: bold;
-}
-
-/* DESTAQUE FINAL */
-.procedure-highlight {
-  margin-top: 60px;
-  background: #f8f8f8;
-  padding: 30px;
-  border-radius: 18px;
-  border-left: 6px solid var(--secondary);
-}
-
-.procedure-highlight p {
-  margin-bottom: 0;
-}
-
-/* RESPONSIVO */
-@media (max-width: 900px) {
-  .procedure-step, .procedure-step.reverse {
-    flex-direction: column;
-    margin-bottom: 60px;
-  }
-
-  .procedure-image {
-    width: 100%;
-    height: 260px;
-  }
-
-  .procedure-step.reverse {
-    flex-direction: column-reverse;
-  }
-
-  .procedure-highlight{
-    padding: 20px;
-  }
-}
-
 /* SOBRE MIM */
 .about .section-header {
   text-align: center;
@@ -757,11 +583,6 @@ button:focus-visible {
 
 .about-space {
   margin-bottom: 0;
-}
-
-.about-keyword {
-  font-weight: 600;
-  color: var(--secondary);
 }
 
 /* BOTÃO */

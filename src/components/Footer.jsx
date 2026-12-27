@@ -43,7 +43,6 @@ export default function Footer() {
             <ul>
               <li><button onClick={() => handleScrollTo("inicio")}>Início</button></li>
               <li><button onClick={() => handleScrollTo("servicos")}>Serviços</button></li>
-              <li><button onClick={() => handleScrollTo("consulta")}>Consulta</button></li>
               <li><button onClick={() => handleScrollTo("sobre")}>Sobre</button></li>
               <li><button onClick={() => handleScrollTo("blog")}>Artigos</button></li>
               <li><button onClick={() => handleScrollTo("contato")}>Contato</button></li>
@@ -74,7 +73,7 @@ export default function Footer() {
                 @dralueinebarradas
               </a>
             </p>
-            <span className="footer-location">Av. Nazeazeno Ferreira,<br/>60 - Padre Luiz,<br/>Bragança - PA</span>
+            <span className="footer-location">Rua Nazeazeno Ferreira, 50<br/>Padre Luiz, próximo ao CAPS Infantil<br/>Bragança - PA</span>
           </div>
         </div>
       </div>

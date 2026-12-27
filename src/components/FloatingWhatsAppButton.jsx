@@ -6,7 +6,7 @@ const AUTO_HIDE_DELAY_MS = 2400;
 export default function FloatingWhatsAppButton({
   label = "Agende sua consulta",
   phone = "5591985807373",
-  message = "Olá Dra. Lueine, gostaria de agendar uma consulta.",
+  message = "Olá Dra. Lueine, vim pelo artigo e gostaria de agendar uma consulta.",
   resetKey = ""
 }) {
   const [hiddenResetKey, setHiddenResetKey] = useState(null);
